@@ -1,0 +1,19 @@
+# build artefacts
+out/
+.work/
+webui/
+node_modules/
+dist/
+*.zip
+*.zip.sha256
+
+# python
+__pycache__/
+*.pyc
+
+# local
+schema_strings_en.json
+*.rej
+*.orig
+.env
+.env.*
